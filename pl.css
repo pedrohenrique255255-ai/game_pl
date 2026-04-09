@@ -1,0 +1,100 @@
+body {
+
+  background: radial-gradient(circle, #020617, #000);
+
+  color: #00ffcc;
+
+  font-family: monospace;
+
+  margin: 0;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  height: 100vh;
+
+}
+
+/* MENU */
+
+.menu {
+
+  text-align: center;
+
+}
+
+.menu input {
+
+  padding: 10px;
+
+  border-radius: 8px;
+
+  border: none;
+
+  margin: 10px;
+
+}
+
+.menu button {
+
+  padding: 10px 20px;
+
+  background: #00ffcc;
+
+  border: none;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+}
+
+.menu ul {
+
+  list-style: none;
+
+  padding: 0;
+
+}
+
+/* JOGO */
+
+.game-container {
+
+  display: none;
+
+  text-align: center;
+
+}
+
+canvas {
+
+  background: #161b22;
+
+  border: 2px solid #00ffcc;
+
+  box-shadow: 0 0 25px #00ffcc55;
+
+}
+
+/* CONTROLES */
+
+.controls button {
+
+  padding: 12px;
+
+  margin: 5px;
+
+  border-radius: 8px;
+
+  border: none;
+
+  background: #00ffcc;
+
+}
+ canvas {
+ touch-action: none;
+}

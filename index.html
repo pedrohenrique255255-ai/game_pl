@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Snake Dev PRO</title>
+<link rel="stylesheet" href="pl.css">
+</head>
+<body>
+<div class="menu" id="menu">
+<h1>🐍 Snake Dev PRO</h1>
+<input type="text" id="playerName" placeholder="Seu nome">
+<button onclick="startGame()">Jogar</button>
+<h2>🏆 Ranking</h2>
+<ul id="ranking"></ul>
+</div>
+<div class="game-container" id="gameContainer">
+<p>Pontuação: <span id="score">0</span></p>
+<canvas id="game" width="300" height="300"></canvas>
+<div class="controls">
+<button onclick="setDirection('UP')">⬆️</button>
+<div>
+<button onclick="setDirection('LEFT')">⬅️</button>
+<button onclick="setDirection('DOWN')">⬇️</button>
+<button onclick="setDirection('RIGHT')">➡️</button>
+</div>
+</div>
+</div>
+<script src="pl.js"></script>
+</body>
+</html>
+ 
